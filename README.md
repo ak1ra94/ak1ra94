@@ -1,9 +1,3 @@
-<!--
-  GITHUB PROFILE — ak1ra94
-  Drop this README.md and ak1ra-banner.svg into a repo named EXACTLY like your
-  username: ak1ra94/ak1ra94 — GitHub will pin it to the top of your profile.
--->
-
 <p align="center">
   <img src="./ak1ra-banner.svg" alt="ak1ra // Jimmy — Offensive Security" width="100%"/>
 </p>
@@ -82,7 +76,7 @@ ak1ra@neo-tokyo:~$ ls -la ./
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ak1ra94&hide_border=true&background=0b0b14&stroke=ff2a6d&ring=05d9e8&fire=d300c5&currStreakLabel=05d9e8&sideLabels=e8e8f0&dates=6d6d85&currStreakNum=e8e8f0&sideNums=e8e8f0"/>
+  <img src="https://streak-stats.demolab.com/?user=ak1ra94&hide_border=true&background=0b0b14&stroke=ff2a6d&ring=05d9e8&fire=d300c5&currStreakLabel=05d9e8&sideLabels=e8e8f0&dates=6d6d85&currStreakNum=e8e8f0&sideNums=e8e8f0"/>
 </p>
 
 ---
