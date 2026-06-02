@@ -22,7 +22,7 @@ session logic, access control, trust boundaries. I find the exact spot where the
 logic bends, and then I push.
 
 This profile is my open lab. Every **lab, payload, writeup, script and tool** I build
-along the way lives here — out in the open, version-controlled, no black box.
+along the way lives here, out in the open, version-controlled, no black box.
 
 ```bash
 ak1ra@neo-tokyo:~$ cat ./current_focus.txt
