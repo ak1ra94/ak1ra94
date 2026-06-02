@@ -1,19 +1,18 @@
 <!--
-  PERFIL GITHUB — ak1ra94
-  Coloque este README.md e o arquivo ak1ra-banner.svg dentro de um repositório
-  chamado EXATAMENTE igual ao seu usuário: ak1ra94/ak1ra94
-  Assim o GitHub mostra ele no topo do seu perfil automaticamente.
+  GITHUB PROFILE — ak1ra94
+  Drop this README.md and ak1ra-banner.svg into a repo named EXACTLY like your
+  username: ak1ra94/ak1ra94 — GitHub will pin it to the top of your profile.
 -->
 
 <p align="center">
-  <img src="./ak1ra-banner.svg" alt="ak1ra // Jimmy S — Offensive Security" width="100%"/>
+  <img src="./ak1ra-banner.svg" alt="ak1ra // Jimmy — Offensive Security" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://tryhackme.com/p/SEU-USER"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white"/></a>
-  <a href="https://app.hackthebox.com/profile/SEU-ID"><img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=flat-square&logo=hackthebox&logoColor=black"/></a>
-  <img src="https://komarev.com/ghpvc/?username=ak1ra94&style=flat-square&color=ff2a6d&label=visitas"/>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://tryhackme.com/p/YOUR-USER"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white"/></a>
+  <a href="https://app.hackthebox.com/profile/YOUR-ID"><img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=flat-square&logo=hackthebox&logoColor=black"/></a>
+  <img src="https://komarev.com/ghpvc/?username=ak1ra94&style=flat-square&color=ff2a6d&label=intrusions"/>
 </p>
 
 ---
@@ -22,21 +21,23 @@
 ak1ra@neo-tokyo:~$ whoami
 ```
 
-Sou **Jimmy** — estudante de **Cibersegurança** com foco em **segurança ofensiva** e
-**aplicações web**. Minha pegada é entender como os sistemas funcionam na prática:
-fluxos de autenticação, controle de acesso, lógica de sessão e onde tudo isso quebra.
+I'm **Jimmy** — a cybersecurity student living on the **offensive side** of the fence,
+hunting bugs in **web applications**. My approach is simple: I don't trust how
+something is *supposed* to work — I tear into how it *actually* works. Auth flows,
+session logic, access control, trust boundaries. I find the exact spot where the
+logic bends, and then I push.
 
-Esse perfil é meu laboratório aberto. Aqui vão **labs, payloads, writeups, scripts e
-ferramentas** que eu construo e estudo no caminho.
+This profile is my open lab. Every **lab, payload, writeup, script and tool** I build
+along the way lives here — out in the open, version-controlled, no black box.
 
 ```bash
 ak1ra@neo-tokyo:~$ cat ./current_focus.txt
 ```
 
-- 🎯 Pentest de aplicações web (OWASP Top 10 na unha)
-- 🧪 Montando labs próprios pra reproduzir vulnerabilidades do zero
-- ✍️ Documentando tudo em writeups — se não está escrito, não foi aprendido
-- 🛠️ Automatizando recon e tarefas repetitivas com Python/Bash
+- 🎯 Web application pentesting — the OWASP Top 10, by hand, until it's muscle memory
+- 🧪 Building my own vulnerable labs to reproduce real bugs from zero
+- ✍️ Documenting everything — if it isn't written down, it wasn't learned
+- 🛠️ Killing repetitive recon with Python & Bash so I can think instead of type
 
 ---
 
@@ -55,25 +56,25 @@ ak1ra@neo-tokyo:~$ cat ./current_focus.txt
 
 ---
 
-### 🗂️ Mapa do repositório
+### 🗂️ Repository Map
 
 ```bash
 ak1ra@neo-tokyo:~$ ls -la ./
 ```
 
-| Repo | O que tem dentro |
-|------|------------------|
-| 🧪 [**labs**](https://github.com/ak1ra94/labs) | Ambientes vulneráveis que montei pra estudar (Docker, VMs, setups) |
-| 💉 [**payloads**](https://github.com/ak1ra94/payloads) | Coleção de payloads organizados por tipo (XSS, SQLi, SSTI, LFI...) |
-| 📝 [**writeups**](https://github.com/ak1ra94/writeups) | Resoluções de máquinas e CTFs (THM, HTB, etc.) com passo a passo |
-| 🛠️ [**scripts**](https://github.com/ak1ra94/scripts) | Automações de recon, enumeração e tarefas repetitivas |
-| 🗃️ [**cybersec-arsenal**](https://github.com/ak1ra94/cybersec-arsenal) | Cheatsheets, anotações e referências de bolso |
+| Repo | Loot inside |
+|------|-------------|
+| 🧪 [**labs**](https://github.com/ak1ra94/labs) | Vulnerable environments I built to break on purpose (Docker, VMs, setups) |
+| 💉 [**payloads**](https://github.com/ak1ra94/payloads) | Battle-tested payloads sorted by class — XSS, SQLi, SSTI, LFI, XXE |
+| 📝 [**writeups**](https://github.com/ak1ra94/writeups) | Machine & CTF walkthroughs (THM, HTB) — recon to root, no skipped steps |
+| 🛠️ [**scripts**](https://github.com/ak1ra94/scripts) | Recon, enumeration and grunt-work automation |
+| 🗃️ [**cybersec-arsenal**](https://github.com/ak1ra94/cybersec-arsenal) | Cheatsheets, field notes and pocket references |
 
-> Os links acima já apontam pro padrão sugerido — crie os repos com esses nomes e tudo conecta.
+> Links already follow the suggested layout — spin up the repos with these names and everything wires together.
 
 ---
 
-### 📊 Estatísticas
+### 📊 Telemetry
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ak1ra94&show_icons=true&hide_border=true&bg_color=0b0b14&title_color=ff2a6d&icon_color=05d9e8&text_color=e8e8f0"/>
@@ -87,6 +88,6 @@ ak1ra@neo-tokyo:~$ ls -la ./
 ---
 
 <p align="center">
-  <em>"Entender pra defender. Quebrar pra aprender."</em><br>
+  <em>"Break it to understand it. Understand it to defend it."</em><br>
   <code>Hack the World_</code>
 </p>
