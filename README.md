@@ -1,87 +1,164 @@
-<p align="center">
-  <img src="./ak1ra-banner.svg" alt="ak1ra // Jimmy — Offensive Security" width="100%"/>
-</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jimmydsantos/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://tryhackme.com/p/YOUR-USER"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white"/></a>
-  <a href="https://app.hackthebox.com/profile/YOUR-ID"><img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=flat-square&logo=hackthebox&logoColor=black"/></a>
-  <img src="https://komarev.com/ghpvc/?username=ak1ra94&style=flat-square&color=ff2a6d&label=intrusions"/>
-</p>
+<div align="center">
 
----
+# Jimmy Santos
 
-```bash
-ak1ra@neo-tokyo:~$ whoami
-```
+### IT Support | Cybersecurity | Identity & Access Management
 
-I'm **Jimmy** — a cybersecurity student living on the **offensive side** of the fence,
-hunting bugs in **web applications**. My approach is simple: I don't trust how
-something is *supposed* to work — I tear into how it *actually* works. Auth flows,
-session logic, access control, trust boundaries. I find the exact spot where the
-logic bends, and then I push.
+Building practical skills in identity security, access management and enterprise IT infrastructure.
 
-This profile is my open lab. Every **lab, payload, writeup, script and tool** I build
-along the way lives here, out in the open, version-controlled, no black box.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jimmydsantos/)
+![Focus](https://img.shields.io/badge/Focus-Identity%20%26%20Access%20Management-183153?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Hands--on%20Learning-16836D?style=flat-square)
 
-```bash
-ak1ra@neo-tokyo:~$ cat ./current_focus.txt
-```
-
-- 🎯 Web application pentesting — the OWASP Top 10, by hand, until it's muscle memory
-- 🧪 Building my own vulnerable labs to reproduce real bugs from zero
-- ✍️ Documenting everything — if it isn't written down, it wasn't learned
-- 🛠️ Killing repetitive recon with Python & Bash so I can think instead of type
+</div>
 
 ---
 
-### ⚡ Arsenal
+## About Me
 
-![Linux](https://img.shields.io/badge/Linux-1a1a1a?style=for-the-badge&logo=linux&logoColor=ff2a6d)
-![Kali](https://img.shields.io/badge/Kali-1a1a1a?style=for-the-badge&logo=kalilinux&logoColor=05d9e8)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-1a1a1a?style=for-the-badge&logo=burpsuite&logoColor=ff6633)
-![Python](https://img.shields.io/badge/Python-1a1a1a?style=for-the-badge&logo=python&logoColor=05d9e8)
-![Bash](https://img.shields.io/badge/Bash-1a1a1a?style=for-the-badge&logo=gnubash&logoColor=00ff9f)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1a1a?style=for-the-badge&logo=javascript&logoColor=f7df1e)
-![Nmap](https://img.shields.io/badge/Nmap-1a1a1a?style=for-the-badge&logo=nmap&logoColor=d300c5)
-![Wireshark](https://img.shields.io/badge/Wireshark-1a1a1a?style=for-the-badge&logo=wireshark&logoColor=05d9e8)
-![Docker](https://img.shields.io/badge/Docker-1a1a1a?style=for-the-badge&logo=docker&logoColor=2496ed)
-![Git](https://img.shields.io/badge/Git-1a1a1a?style=for-the-badge&logo=git&logoColor=ff2a6d)
+I'm **Jimmy Santos**, an IT Support Technician and Cybersecurity undergraduate student focused on building a career in **Identity & Access Management (IAM)**.
 
----
+My professional background includes technical support, IT infrastructure, software development, risk analysis and fraud prevention.
 
-### 🗂️ Repository Map
+I currently provide IT support in a public-sector environment, working with Windows workstations, network troubleshooting, corporate systems and user-related technical incidents.
 
-```bash
-ak1ra@neo-tokyo:~$ ls -la ./
-```
+My goal is to apply this experience to enterprise identity administration, access control, security operations and identity governance.
 
-| Repo | Loot inside |
-|------|-------------|
-| 🧪 [**labs**](https://github.com/ak1ra94/labs) | Vulnerable environments I built to break on purpose (Docker, VMs, setups) |
-| 💉 [**payloads**](https://github.com/ak1ra94/payloads) | Battle-tested payloads sorted by class — XSS, SQLi, SSTI, LFI, XXE |
-| 📝 [**writeups**](https://github.com/ak1ra94/writeups) | Machine & CTF walkthroughs (THM, HTB) — recon to root, no skipped steps |
-| 🛠️ [**scripts**](https://github.com/ak1ra94/scripts) | Recon, enumeration and grunt-work automation |
-| 🗃️ [**cybersec-arsenal**](https://github.com/ak1ra94/cybersec-arsenal) | Cheatsheets, field notes and pocket references |
-
-> Links already follow the suggested layout — spin up the repos with these names and everything wires together.
+I believe technical knowledge should be supported by practical implementation, systematic troubleshooting and clear documentation.
 
 ---
 
-### 📊 Telemetry
+## Current Technical Focus
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ak1ra94&show_icons=true&hide_border=true&bg_color=0b0b14&title_color=ff2a6d&icon_color=05d9e8&text_color=e8e8f0"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ak1ra94&layout=compact&hide_border=true&bg_color=0b0b14&title_color=ff2a6d&text_color=e8e8f0"/>
-</p>
+My learning journey is centered on the technologies and processes used in enterprise IAM environments.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ak1ra94&hide_border=true&background=0b0b14&stroke=ff2a6d&ring=05d9e8&fire=d300c5&currStreakLabel=05d9e8&sideLabels=e8e8f0&dates=6d6d85&currStreakNum=e8e8f0&sideNums=e8e8f0"/>
-</p>
+| Area | Learning Focus |
+|---|---|
+| Identity & Access Management | Identity lifecycle, provisioning and deprovisioning |
+| Active Directory | Domains, users, groups, OUs and permissions |
+| Access Control | Least privilege, RBAC and access reviews |
+| Windows Server | Administration, services and troubleshooting |
+| PowerShell | Identity administration and automation |
+| Microsoft Entra ID | Cloud identities, authentication and MFA |
+| Identity Governance | Access policies, audit and compliance |
+
+These topics represent my development roadmap, not a claim of professional expertise in every technology.
 
 ---
 
-<p align="center">
-  <em>"Break it to understand it. Understand it to defend it."</em><br>
-  <code>Hack the World_</code>
-</p>
+## Technical Background
+
+**IT Support & Infrastructure**
+
+- Windows environments and workstation support
+- Technical troubleshooting and incident management
+- TCP/IP networking, DNS and DHCP
+- Linux fundamentals
+- IT service management and ticket handling
+
+**Security & Risk**
+
+- Operational risk analysis
+- Fraud prevention and anomaly investigation
+- Security awareness and operational controls
+- Incident identification and escalation
+
+**Development & Data**
+
+- JavaScript and Node.js
+- MySQL and database fundamentals
+- API integration
+- Data analysis and operational reporting
+
+**Current Lab Tools**
+
+- Windows Server 2025 Evaluation
+- Oracle VirtualBox
+- HashiCorp Vagrant
+- Windows PowerShell
+
+---
+
+## Featured Project
+
+### Enterprise Active Directory & IAM Lab
+
+**Status: Infrastructure preparation in progress**
+
+A hands-on project designed to simulate identity and access management processes within a Windows enterprise environment.
+
+**Project objectives**
+
+- Build a reproducible Windows Server environment
+- Configure an Active Directory domain
+- Manage organizational units, users and security groups
+- Implement role-based access control
+- Configure and validate access permissions
+- Investigate authentication and authorization issues
+- Document administrative procedures and test results
+
+**Current verified progress**
+
+- Windows Server 2025 installed and validated
+- VirtualBox and Vagrant configured
+- Initial Vagrantfile created and syntax validated
+
+**Next milestones**
+
+- Validate WinRM communication
+- Prepare a local Vagrant base box
+- Deploy the domain controller
+- Configure an isolated lab network
+- Deploy a Windows client workstation
+
+Project documentation and implementation artifacts will be published as the laboratory progresses.
+
+---
+
+## IAM Project Roadmap
+
+| Project | Status |
+|---|---|
+| Enterprise Active Directory & IAM Lab | In preparation |
+| Automated Identity Lifecycle Management | Planned |
+| IAM Access Governance & Audit | Planned |
+| Cloud Identity & Microsoft Entra ID | Planned |
+| IAM Troubleshooting Challenge | Planned |
+
+Projects will include implementation details, technical decisions, troubleshooting notes and validated results.
+
+Completed work will be distinguished from planned activities.
+
+---
+
+## Professional Background
+
+My experience connects several areas relevant to enterprise IT and security:
+
+- **IT Support:** user support, incident resolution and infrastructure troubleshooting.
+- **Risk Analysis:** investigation, fraud prevention, data analysis and operational security.
+- **Software Development:** web applications, databases and system maintenance.
+- **Operations:** process organization, documentation and service delivery.
+
+This multidisciplinary background supports my development toward IAM operations and identity security.
+
+---
+
+## Learning Philosophy
+
+> Build it. Understand it. Secure it. Document it.
+
+My repositories are intended to demonstrate practical learning, reproducible configurations and technical problem-solving.
+
+All security-related activities are performed in personal laboratory environments or explicitly authorized systems.
+
+---
+
+<div align="center">
+
+**Identity • Access • Security • Automation**
+
+[LinkedIn](https://www.linkedin.com/in/jimmydsantos/) · [GitHub](https://github.com/ak1ra94)
+
+</div>
