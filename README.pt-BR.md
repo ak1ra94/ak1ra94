@@ -36,7 +36,7 @@ Minha experiência reúne **suporte e infraestrutura Windows**, **análise de ri
 
 ## Projeto em Destaque — [Enterprise IAM Lab](https://github.com/ak1ra94/enterprise-iam-lab)
 
-**Status:** Em andamento — Módulo 2 ativo (Domain Controller `corp.lab` em operação e validado)
+**Status:** Projeto 1 (Active Directory `corp.lab`) concluído — avançando para o Módulo 3 (Automação IAM JML com PowerShell)
 
 Laboratório corporativo isolado e reproduzível de Active Directory e IAM, criado para praticar administração de identidades, governança de menor privilégio, troubleshooting e automação com PowerShell.
 
@@ -44,22 +44,22 @@ Laboratório corporativo isolado e reproduzível de Active Directory e IAM, cria
 
 | Hostname | Sistema Operacional | Endereço IP | Função e Estado Validado | Snapshot Baseline |
 |---|---|---|---|---|
-| `DC01` | Windows Server 2025 Standard Eval | `10.10.10.10/24` | **Domain Controller (`corp.lab` / `CORP`) + DNS integrado** — `NTDS`, `DNS`, `Netlogon`, `kdc` e registros SRV (`_ldap`, `_kerberos`) validados | `post-dcpromo-clean` (a frio) |
-| `CLIENT01` | Windows 11 Enterprise Eval | `10.10.10.20/24` | Estação de trabalho (`WORKGROUP`, DNS `10.10.10.10`) — conectividade WinRM validada, pronta para ingresso no domínio | `clean-pre-domain` |
+| `DC01` | Windows Server 2025 Standard Eval | `10.10.10.10/24` | **Domain Controller (`corp.lab` / `CORP`) + DNS integrado ao AD** — endurecido para escutar e registrar exclusivamente em `10.10.10.10` (DNS single-homed) | `post-dcpromo-clean` (a frio) |
+| `CLIENT01` | Windows 11 Enterprise Eval | `10.10.10.20/24` | **Ingressado em `corp.lab`** (`OU=Workstations`, `DomainAuthenticated`, TGT Kerberos validado via `klist`) | `post-domain-join-clean` |
 
 ### Progresso Validado e Boas Práticas
-- [x] **Imagem Base Reproduzível:** Box base local de Windows Server 2025 empacotada com Vagrant, VirtualBox e Sysprep para evitar conflito de Machine SID.
-- [x] **Gerenciamento Remoto Seguro:** WinRM configurado via NAT local (`127.0.0.1:55985 -> 5985`) com autenticação `:negotiate`, sem expor portas administrativas à rede externa.
-- [x] **Higiene de Segredos:** Credenciais injetadas apenas em tempo de execução via variável de ambiente local (`IAM_WINRM_PASSWORD`), nunca versionadas no Git.
-- [x] **Implantação do Active Directory:** `DC01` promovido para `corp.lab` com DNS integrado ao AD, registros SRV validados e snapshot a frio (`post-dcpromo-clean`) para evitar risco de *USN rollback* no `NTDS.dit`.
+- [x] **Infraestrutura Base e Higiene de Segredos:** Imagem base reproduzível Vagrant/VirtualBox (Sysprep), rede isolada (`10.10.10.0/24`), WinRM em loopback (`:negotiate`) e injeção de segredos apenas em tempo de execução (`IAM_WINRM_PASSWORD`).
+- [x] **Implantação do AD DS e Ingresso no Domínio:** Implantação do AD DS no `DC01` (`corp.lab`), hardening de DNS single-homed (`10.10.10.10`), ingresso do `CLIENT01` no domínio + troubleshooting UEFI `DXE_AP`, e validação de Kerberos (`klist`) e canal seguro (`nltest`).
+- [x] **Governança, AGDLP e Delegação de Menor Privilégio:** Hierarquia de 10 OUs (`OU=Corp,DC=corp,DC=lab`), RBAC **AGDLP** para NTFS (`GG_Financeiro` -> `DL_Pasta_Financeiro_RW` -> `C:\Shares\Financeiro`) e delegação de menor privilégio de `Reset Password` para o Help Desk (`GG_HelpDesk` em `OU=Users`, validada com teste positivo `frodo.baggins` e teste negativo `Administrator` -> `Access is denied`).
+- [x] **Bloqueio de Conta e Auditoria de Segurança:** `Account Lockout Policy` (`5` tentativas / `15m` / `15m`) validada com auditoria no Security Event Log (`4624`, `4625`, `4740`, `4768`, `4769`) e `Unlock-ADAccount`.
 
 ### Próximas Etapas
-- [ ] Ingresso do `CLIENT01` em `corp.lab`, inspeção de tickets Kerberos (`klist`) e auditoria de eventos de logon (`4624`, `4768`, `4769`).
-- [ ] Desenho de OUs, delegação de menor privilégio para Help Desk e aplicação do modelo **AGDLP**.
-- [ ] Automação do ciclo de vida JML (Joiner, Mover, Leaver) e relatórios de auditoria de acesso com PowerShell.
+- [ ] Automatizar o ciclo completo Joiner/Mover/Leaver (JML) — provisionamento, offboarding e relatórios agendados de revisão de acessos em PowerShell (Módulo 3).
+- [ ] Implementar cenários de identidade híbrida e governança no Microsoft Entra ID (MFA, Conditional Access, PIM — Módulo 4).
 
 **Documentação e Artefatos:**
-[`architecture.md`](https://github.com/ak1ra94/enterprise-iam-lab/blob/main/docs/architecture.md) · [`winrm-setup.md`](https://github.com/ak1ra94/enterprise-iam-lab/blob/main/docs/winrm-setup.md) · [`ad-deployment.md`](https://github.com/ak1ra94/enterprise-iam-lab/blob/main/docs/ad-deployment.md) · [`demo-winrm.ps1`](https://github.com/ak1ra94/enterprise-iam-lab/blob/main/scripts/demo-winrm.ps1)
+- **Docs:** [`architecture.md`](https://github.com/ak1ra94/enterprise-iam-lab/blob/main/docs/architecture.md) · [`winrm-setup.md`](https://github.com/ak1ra94/enterprise-iam-lab/blob/main/docs/winrm-setup.md) · [`ad-deployment.md`](https://github.com/ak1ra94/enterprise-iam-lab/blob/main/docs/ad-deployment.md) · [`ou-agdlp-delegation.md`](https://github.com/ak1ra94/enterprise-iam-lab/blob/main/docs/ou-agdlp-delegation.md)
+- **Scripts:** [`demo-winrm.ps1`](https://github.com/ak1ra94/enterprise-iam-lab/blob/main/scripts/demo-winrm.ps1) · [`setup-ou-agdlp.ps1`](https://github.com/ak1ra94/enterprise-iam-lab/blob/main/scripts/setup-ou-agdlp.ps1) · [`audit-ad-security.ps1`](https://github.com/ak1ra94/enterprise-iam-lab/blob/main/scripts/audit-ad-security.ps1) · [`verify-domain-health.ps1`](https://github.com/ak1ra94/enterprise-iam-lab/blob/main/scripts/verify-domain-health.ps1)
 
 ---
 
@@ -90,9 +90,9 @@ Laboratório corporativo isolado e reproduzível de Active Directory e IAM, cria
 |---|---|---|
 | **M0 — Infraestrutura Base** | Rede isolada (`10.10.10.0/24`), automação Vagrant/VirtualBox, WinRM e higiene de segredos | ![Concluído](https://img.shields.io/badge/Conclu%C3%ADdo-16A34A?style=flat-square) |
 | **M1 — Fundamentos IAM** | AuthN/AuthZ/Accounting, ciclo JML, RBAC, menor privilégio e governança de acessos | ![Concluído](https://img.shields.io/badge/Conclu%C3%ADdo-16A34A?style=flat-square) |
-| **M2 — Active Directory (`corp.lab`)** | Promoção do `DC01` (concluída), ingresso do `CLIENT01`, auditoria Kerberos, OUs, AGDLP e GPOs | ![Em andamento](https://img.shields.io/badge/Em%20andamento-0284C7?style=flat-square) |
-| **M3 — Automação IAM com PowerShell** | Scripts de provisionamento/desprovisionamento, auditoria de contas e relatórios de acesso | ![Planejado](https://img.shields.io/badge/Planejado-475569?style=flat-square) |
-| **M4 — Identidade Híbrida e Entra ID** | Conceitos de sincronização de diretórios, MFA, Acesso Condicional e governança em nuvem | ![Planejado](https://img.shields.io/badge/Planejado-475569?style=flat-square) |
+| **M2 — Active Directory (`corp.lab`)** | Promoção do `DC01` e DNS single-homed, ingresso do `CLIENT01`, auditoria Kerberos/Event Log, 10 OUs, RBAC AGDLP, delegação Help Desk e GPO de Account Lockout | ![Concluído](https://img.shields.io/badge/Conclu%C3%ADdo-16A34A?style=flat-square) |
+| **M3 — Automação IAM com PowerShell** | Provisionamento completo Joiner/Mover/Leaver (JML), offboarding, auditoria de contas e relatórios agendados de revisão de acessos | ![Próximo](https://img.shields.io/badge/Pr%C3%B3ximo-0284C7?style=flat-square) |
+| **M4 — Identidade Híbrida e Entra ID** | Conceitos de sincronização de diretórios, MFA, Conditional Access, PIM e governança de identidade em nuvem | ![Planejado](https://img.shields.io/badge/Planejado-475569?style=flat-square) |
 
 ---
 
